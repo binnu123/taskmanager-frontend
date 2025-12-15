@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const BASE = 'http://localhost:4000'; // change if needed
+const BASE = process.env.REACT_APP_API_URL; // change if needed
 
 const api = axios.create({
     baseURL: BASE,
