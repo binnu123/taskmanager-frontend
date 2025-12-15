@@ -1,6 +1,8 @@
 import axios from 'axios';
 
 const BASE = process.env.REACT_APP_API_URL; // change if needed
+console.log('BASE URL ----------', BASE);
+
 
 const api = axios.create({
     baseURL: BASE,
